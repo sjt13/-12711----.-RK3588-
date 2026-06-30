@@ -1,0 +1,5 @@
+uav_platform:
+  ros__parameters:
+    autopilot_backend: px4
+    state_publish_rate_hz: 1.0
+    action_backend: placeholder

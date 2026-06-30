@@ -1,0 +1,369 @@
+﻿Panels:
+  - Class: rviz_common/Displays
+    Help Height: 70
+    Name: Displays
+    Property Tree Widget:
+      Expanded: ~
+      Splitter Ratio: 0.5
+    Tree Height: 109
+  - Class: rviz_common/Selection
+    Name: Selection
+  - Class: rviz_common/Tool Properties
+    Expanded: ~
+    Name: Tool Properties
+    Splitter Ratio: 0.5
+  - Class: rviz_common/Views
+    Expanded:
+      - /Current View1
+    Name: Views
+    Splitter Ratio: 0.5
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 0.699999988079071
+      Cell Size: 1
+      Class: rviz_default_plugins/Grid
+      Color: 160; 160; 160
+      Enabled: true
+      Line Style:
+        Line Width: 0.029999999329447746
+        Value: Lines
+      Name: Ground Grid
+      Normal Cell Count: 0
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Plane: XY
+      Plane Cell Count: 40
+      Reference Frame: map
+      Value: true
+    - Alpha: 0.699999988079071
+      Class: rviz_default_plugins/Map
+      Color Scheme: map
+      Draw Behind: false
+      Enabled: true
+      Name: Shared Occupancy Map
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        Filter size: 10
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /uav/map
+      Update Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /uav/map_updates
+      Use Timestamp: false
+      Value: true
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Frame Timeout: 15
+      Frames:
+        All Enabled: true
+        camera_color_frame:
+          Value: true
+        uav/color_optical_frame:
+          Value: true
+        camera_depth_frame:
+          Value: true
+        camera_depth_optical_frame:
+          Value: true
+        uav/camera_link:
+          Value: true
+        uav/color_optical_frame:
+          Value: true
+        map:
+          Value: true
+        uav/arm_ne_sw:
+          Value: true
+        uav/arm_nw_se:
+          Value: true
+        uav/astra_body:
+          Value: true
+        uav/base_link:
+          Value: true
+        uav/flight_controller_box:
+          Value: true
+        uav/front_left_leg:
+          Value: true
+        uav/front_left_motor:
+          Value: true
+        uav/front_right_leg:
+          Value: true
+        uav/front_right_motor:
+          Value: true
+        uav/fuselage:
+          Value: true
+        uav/odom:
+          Value: true
+        uav/rear_left_leg:
+          Value: true
+        uav/rear_left_motor:
+          Value: true
+        uav/rear_right_leg:
+          Value: true
+        uav/rear_right_motor:
+          Value: true
+        uav/t265_body:
+          Value: true
+      Marker Scale: 0.3499999940395355
+      Name: TF Tree
+      Show Arrows: true
+      Show Axes: true
+      Show Names: false
+      Tree:
+        map:
+          uav/odom:
+            uav/base_link:
+              uav/camera_link:
+                {}
+              uav/color_optical_frame:
+                {}
+              uav/astra_body:
+                {}
+              uav/flight_controller_box:
+                {}
+              uav/fuselage:
+                uav/arm_ne_sw:
+                  {}
+                uav/arm_nw_se:
+                  {}
+                uav/front_left_leg:
+                  {}
+                uav/front_left_motor:
+                  {}
+                uav/front_right_leg:
+                  {}
+                uav/front_right_motor:
+                  {}
+                uav/rear_left_leg:
+                  {}
+                uav/rear_left_motor:
+                  {}
+                uav/rear_right_leg:
+                  {}
+                uav/rear_right_motor:
+                  {}
+              uav/t265_body:
+                {}
+      Update Interval: 0
+      Value: true
+    - Alpha: 1
+      Class: rviz_default_plugins/RobotModel
+      Collision Enabled: false
+      Description File: ""
+      Description Source: Topic
+      Description Topic:
+        Depth: 5
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /uav/robot_description
+      Enabled: true
+      Links:
+        All Links Enabled: true
+        Expand Joint Details: false
+        Expand Link Details: false
+        Expand Tree: false
+        Link Tree Style: Links in Alphabetic Order
+        uav/arm_ne_sw:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/arm_nw_se:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/astra_body:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/base_link:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+        uav/flight_controller_box:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/front_left_leg:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/front_left_motor:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/front_right_leg:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/front_right_motor:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/fuselage:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/rear_left_leg:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/rear_left_motor:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/rear_right_leg:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/rear_right_motor:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        uav/t265_body:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+      Mass Properties:
+        Inertia: false
+        Mass: false
+      Name: UAV Robot Model
+      TF Prefix: ""
+      Update Interval: 0
+      Value: true
+      Visual Enabled: true
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Shared Status Markers
+      Namespaces:
+        target_star: true
+        target_star_halo: true
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: visualization_marker_array
+      Value: true
+    - Align Bottom: false
+      Background Alpha: 0.800000011920929
+      Background Color: 0; 0; 0
+      Class: rviz_2d_overlay_plugins/TextOverlay
+      Enabled: true
+      Foreground Alpha: 0.800000011920929
+      Foreground Color: 25; 255; 240
+      Invert Shadow: false
+      Name: Target Info HUD
+      Overtake BG Color Properties: false
+      Overtake FG Color Properties: false
+      Overtake Position Properties: false
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /uav/target_info_overlay
+      Value: true
+      font: DejaVu Sans Mono
+      height: 128
+      hor_alignment: left
+      hor_dist: 0
+      line width: 2
+      text size: 12
+      ver_alignment: top
+      ver_dist: 0
+      width: 128
+  Enabled: true
+  Global Options:
+    Background Color: 32; 34; 36
+    Fixed Frame: uav_map
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+      Hide Inactive Objects: true
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+      Line color: 128; 128; 0
+    - Class: rviz_default_plugins/SetInitialPose
+      Covariance x: 0.25
+      Covariance y: 0.25
+      Covariance yaw: 0.06853891909122467
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /uav/initialpose
+    - Class: rviz_default_plugins/SetGoal
+      Topic:
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /uav/goal_pose
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 14.396255493164062
+      Enable Stereo Rendering:
+        Stereo Eye Separation: 0.05999999865889549
+        Stereo Focal Distance: 1
+        Swap Stereo Eyes: false
+        Value: false
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+      Focal Shape Fixed Size: true
+      Focal Shape Size: 0.05000000074505806
+      Invert Z Axis: false
+      Name: Current View
+      Near Clip Distance: 0.009999999776482582
+      Pitch: 0.7050006985664368
+      Target Frame: uav_map
+      Value: Orbit (rviz_default_plugins)
+      Yaw: 0.9499997496604919
+    Saved: ~
+Window Geometry:
+  Displays:
+    collapsed: false
+  Height: 735
+  Hide Left Dock: false
+  Hide Right Dock: false
+  QMainWindow State: 000000ff00000000fd00000001000000000000019b00000289fc0200000004fb000000100044006900730070006c006100790073010000003b000000ee000000c700fffffffb0000001200530065006c0065006300740069006f006e010000012f000000740000005c00fffffffb0000001e0054006f006f006c002000500072006f007000650072007400690065007301000001a9000000750000005c00fffffffb0000000a005600690065007700730100000224000000a0000000a000ffffff000003190000028900000004000000040000000800000008fc0000000100000002000000010000000a0054006f006f006c00730100000000ffffffff0000000000000000
+  Selection:
+    collapsed: false
+  Tool Properties:
+    collapsed: false
+  Views:
+    collapsed: false
+  Width: 1210
+  X: 70
+  Y: 27

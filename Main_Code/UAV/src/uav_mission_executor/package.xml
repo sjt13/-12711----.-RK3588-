@@ -1,0 +1,14 @@
+<package format="3">
+  <name>uav_mission_executor</name>
+  <version>0.0.1</version>
+  <description>Mission execution package for UAV platform.</description>
+  <maintainer email="todo@example.com">todo</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>mavros_msgs</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

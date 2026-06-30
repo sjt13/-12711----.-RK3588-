@@ -1,0 +1,14 @@
+std_msgs/Header header
+string autopilot
+string vehicle_type
+bool connected
+bool armed
+string mode
+string system_status
+bool has_gps
+bool has_global_position
+float32 battery_remaining_pct
+bool battery_remaining_reliable
+float32 battery_voltage_v
+string[] blockers
+string[] warnings

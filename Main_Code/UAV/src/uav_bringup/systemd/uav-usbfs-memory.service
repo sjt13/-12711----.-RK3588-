@@ -1,0 +1,12 @@
+[Unit]
+Description=Raise USBFS memory for RealSense T265 and RGB-D cameras
+DefaultDependencies=no
+Before=basic.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'echo 256 > /sys/module/usbcore/parameters/usbfs_memory_mb'
+RemainAfterExit=yes
+
+[Install]
+WantedBy=basic.target

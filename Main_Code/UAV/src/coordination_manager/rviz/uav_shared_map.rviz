@@ -1,0 +1,26 @@
+Panels:
+  - Class: rviz_common/Displays
+Visualization Manager:
+  Global Options:
+    Fixed Frame: map
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Shared Map
+      Topic:
+        Value: /map
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Frames:
+        uav/odom: true
+    - Class: rviz_default_plugins/Pose
+      Name: Shared Target
+      Topic:
+        Value: /shared/target_pose
+    - Class: rviz_default_plugins/Pose
+      Name: Shared UAV Pose
+      Topic:
+        Value: /shared/uav_pose
+    - Class: rviz_default_plugins/Pose
+      Name: UAV Detections
+      Topic:
+        Value: /uav/detections

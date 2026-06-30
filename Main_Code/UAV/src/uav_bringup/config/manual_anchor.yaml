@@ -1,0 +1,4 @@
+manual_anchor:
+  enabled: false
+  mode: static_tf_primary
+  notes: reserved_for_future_uav_ugv_initial_alignment

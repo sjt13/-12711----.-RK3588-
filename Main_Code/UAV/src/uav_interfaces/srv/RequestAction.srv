@@ -1,0 +1,8 @@
+string action_name
+string params_json
+bool dry_run
+---
+bool ok
+string reason
+string[] blockers
+string summary
